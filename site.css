@@ -306,7 +306,8 @@ picture{display:block;height:100%}
   background:linear-gradient(160deg,#E7F1EE,#DEE9EC);border:1px solid var(--line);
   display:flex;align-items:center;justify-content:center}
 .tm .av svg{width:56px;height:56px;stroke:var(--ink3);fill:none;stroke-width:1.4;stroke-linecap:round}
-.tm .av img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.tm .av img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.tm .av.has-img{border:0;background:none}
 .tm .av .tmp{position:absolute;left:0;right:0;bottom:0;background:rgba(15,42,61,.62);color:#fff;
   font-size:9.5px;line-height:1.9;text-align:center;letter-spacing:0}
 .tm b{display:block;font-size:16px;font-weight:500;color:var(--navy);line-height:1.6}
