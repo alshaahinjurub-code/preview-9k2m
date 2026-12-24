@@ -1,2 +1,10 @@
+# شركة الشاهين — alshaahinjurub.com
+# الموقع لسه مش منشور للعامة (noindex). عند الإطلاق: احذف Disallow اللي تحت،
+# وشيل التعليق عن السطور الأخيرة، وشيل ميتا noindex من صفحات الموقع.
 User-agent: *
 Disallow: /
+
+# بعد الإطلاق:
+# User-agent: *
+# Allow: /
+# Sitemap: https://alshaahinjurub.com/sitemap.xml

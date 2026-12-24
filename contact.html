@@ -3,10 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تواصل معنا | شركة الشاهين</title>
-<meta name="description" content="تواصل مع شركة الشاهين — الإسكندرية، العامرية، كينج مريوط. اطلب عرض سعر لمواد المحاجر أو النقل.">
+<title>تواصل معنا واطلب عرض سعر | شركة الشاهين</title>
+<meta name="description" content="اطلب عرض سعر لمواد المحاجر أو النقل الثقيل من شركة الشاهين — الإسكندرية، العامرية، كينج مريوط. ابعت الطلب على واتساب.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="googlebot" content="noindex, nofollow">
+<link rel="canonical" href="https://alshaahinjurub.com/contact.html">
+<meta name="theme-color" content="#0F2A3D">
+<link rel="preload" href="readex-pro-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="شركة الشاهين">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="تواصل معنا واطلب عرض سعر | شركة الشاهين">
+<meta property="og:description" content="اطلب عرض سعر لمواد المحاجر أو النقل الثقيل من شركة الشاهين — الإسكندرية، العامرية، كينج مريوط. ابعت الطلب على واتساب.">
+<meta property="og:url" content="https://alshaahinjurub.com/contact.html">
+<meta property="og:image" content="https://alshaahinjurub.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شركة الشاهين — خدمات لوجستية وتوريد مواد محاجر">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تواصل معنا واطلب عرض سعر | شركة الشاهين">
+<meta name="twitter:description" content="اطلب عرض سعر لمواد المحاجر أو النقل الثقيل من شركة الشاهين — الإسكندرية، العامرية، كينج مريوط. ابعت الطلب على واتساب.">
+<meta name="twitter:image" content="https://alshaahinjurub.com/og.jpg">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -14,7 +32,7 @@
 <header class="site">
   <div class="wrap">
     <div class="hrow">
-      <a class="brand" href="index.html"><b>الشاهين</b><span>للمقاولات والتوريدات والخدمات اللوجستية</span></a>
+      <a class="brand" href="index.html"><b>الشاهين</b><span>للخدمات اللوجستية وتوريد مواد المحاجر</span></a>
       <nav class="main"><a class="" href="index.html">الرئيسية</a><a class="" href="about.html">من نحن</a><a class="" href="services.html">الخدمات</a><a class="" href="quarries.html">المحاجر والمواد</a><a class="" href="fleet.html">الأسطول</a><a class="on" href="contact.html">تواصل معنا</a></nav>
       <a class="pill" href="contact.html#quote">اطلب عرض سعر</a>
       <button class="burger" aria-label="القائمة" onclick="document.body.classList.toggle('navopen')"><span></span><span></span><span></span></button>
@@ -33,30 +51,37 @@
 
     <section class="sec" id="quote">
       <div class="cgrid">
-        <form class="form" action="#" method="post">
-          <!-- TODO(وليد): النموذج محتاج يتوصل بخدمة إرسال (Formspree/Web3Forms) أو إيميل قبل النشر -->
+        <form class="form" id="quoteForm">
           <h3 class="h3">اطلب عرض سعر</h3>
-          <p class="fsub">البيانات اللي بتكتبها بتوصلنا ونرد عليها في أقرب وقت.</p>
+          <p class="fsub">اكتب بياناتك، والزرار يفتح واتساب برسالة فيها طلبك جاهزة للإرسال.</p>
           <div class="frow">
-            <div class="field"><label for="n">الاسم</label><input id="n" name="name" type="text" placeholder="اسمك"></div>
-            <div class="field"><label for="t">التليفون / واتساب</label><input id="t" name="phone" type="tel" placeholder="01xxxxxxxxx"></div>
+            <div class="field"><label for="n">الاسم</label><input id="n" name="name" type="text" placeholder="اسمك" required autocomplete="name"></div>
+            <div class="field"><label for="t">التليفون / واتساب</label><input id="t" name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" required autocomplete="tel"></div>
           </div>
           <div class="frow">
             <div class="field"><label for="s">نوع الطلب</label>
-              <select id="s" name="type">
+              <select id="s" name="type" required>
                 <option>توريد مواد محاجر</option>
-                <option>نقل ثقيل (قلابات / فرش)</option>
+                <option>نقل ثقيل (قلابات)</option>
                 <option>خدمات لوجستية</option>
-                <option>مقاولات وتوريدات</option>
                 <option>استفسار</option>
               </select>
             </div>
             <div class="field"><label for="l">مكان الموقع</label><input id="l" name="site" type="text" placeholder="المنطقة / اسم المشروع"></div>
           </div>
-          <div class="field"><label for="q">الكمية المطلوبة</label><input id="q" name="qty" type="text" placeholder="مثال: عدد نقلات أو أمتار مكعبة"></div>
+          <div class="field"><label for="q">الكمية المطلوبة</label><input id="q" name="qty" type="text" placeholder="مثال: عدد نقلات أو أمتار مكعبة" required></div>
           <div class="field"><label for="d">تفاصيل إضافية</label><textarea id="d" name="details" placeholder="نوع الخامة، المقاس، المواعيد..."></textarea></div>
-          <button class="btn" type="submit">اطلب عرض سعر</button>
-          <div class="note"><svg viewBox="0 0 24 24"><path d="M12 4l9 16H3L12 4z"/><path d="M12 10v4.5"/><path d="M12 17.4v.2"/></svg><div>النموذج لسه مش متوصل بخدمة إرسال — لازم يتوصل قبل النشر عشان الرسايل توصلك فعلاً.</div></div>
+          <button class="btn" id="quoteBtn" type="submit">اطلب عرض سعر على واتساب</button>
+          <div class="note" id="quoteNote"><svg viewBox="0 0 24 24"><path d="M12 4l9 16H3L12 4z"/><path d="M12 10v4.5"/><path d="M12 17.4v.2"/></svg><div>الزرار بيفتح واتساب برسالة فيها طلبك. لو واتساب مش متاح على جهازك، الطلب بيظهر هنا جاهز وتقدر تنسخه.</div></div>
+          <div class="qout" id="quoteOut" hidden>
+            <b>طلبك جاهز</b>
+            <pre id="quoteText"></pre>
+            <div class="acts">
+              <button class="qbtn" type="button" id="quoteCopy">انسخ الطلب</button>
+              <a class="qbtn" id="quoteOpen" href="#" target="_blank" rel="noopener" hidden>افتح واتساب</a>
+            </div>
+          </div>
+          <noscript><div class="note"><div>الإرسال على واتساب محتاج جافاسكريبت شغال في المتصفح. لو مش شغال، ابعت طلبك على واتساب الشركة.</div></div></noscript>
         </form>
 
         <div class="info">
@@ -75,8 +100,8 @@
   <div class="wrap">
     <div class="fcols">
       <div>
-        <a class="brand" href="index.html"><b>الشاهين</b><span>للمقاولات والتوريدات والخدمات اللوجستية</span></a>
-        <p style="margin-top:16px">نورد مواد المحاجر والكسارات وننقلها إلى مواقع العمل بقلابات وفرش الشركة، بمستندات واضحة ومواعيد متفق عليها.</p>
+        <a class="brand" href="index.html"><b>الشاهين</b><span>للخدمات اللوجستية وتوريد مواد المحاجر</span></a>
+        <p style="margin-top:16px">نورد مواد المحاجر والكسارات وننقلها إلى مواقع العمل بقلابات الشركة، بمستندات واضحة ومواعيد متفق عليها.</p>
       </div>
       <div>
         <h4>الصفحات</h4>
@@ -106,5 +131,68 @@
     </div>
   </div>
 </footer>
+
+<script>
+(function(){
+  /* ⚠️ المكان الوحيد اللي بيتغير فيه رقم واتساب الشركة.
+     اكتب الرقم بكود الدولة، من غير + أو مسافات أو شرطات. مثال: "201234567890" */
+  var WA_NUMBER = "";
+
+  var form = document.getElementById('quoteForm');
+  if (!form) return;
+  var note = document.getElementById('quoteNote'),
+      out  = document.getElementById('quoteOut'),
+      pre  = document.getElementById('quoteText'),
+      btn  = document.getElementById('quoteBtn'),
+      copy = document.getElementById('quoteCopy'),
+      open = document.getElementById('quoteOpen');
+
+  if (!WA_NUMBER) {
+    btn.textContent = 'جهّز الطلب';
+    note.lastElementChild.textContent = 'الإرسال على واتساب هيشتغل أول ما رقم الشركة يتضاف. لحد ساعتها الطلب بيظهر هنا جاهز وتقدر تنسخه.';
+  }
+
+  function buildText(f){
+    var v = function(k){ var x = f.get(k); return x ? String(x).trim() : ''; };
+    return [
+      'طلب عرض سعر — شركة الشاهين',
+      'الاسم: ' + v('name'),
+      'التليفون: ' + v('phone'),
+      'نوع الطلب: ' + v('type'),
+      'الكمية: ' + v('qty'),
+      'مكان الموقع: ' + (v('site') || '—'),
+      'تفاصيل: ' + (v('details') || '—')
+    ].join('\n');
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = buildText(new FormData(form));
+    pre.textContent = msg;
+    out.hidden = false;
+    if (WA_NUMBER) {
+      var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+      open.href = url;
+      open.hidden = false;
+      var w = window.open(url, '_blank');
+      if (!w) note.lastElementChild.textContent = 'المتصفح منع فتح واتساب تلقائي. اضغط «افتح واتساب» تحت.';
+    }
+    out.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  copy.addEventListener('click', function(){
+    var txt = pre.textContent;
+    var done = function(){ copy.textContent = 'اتنسخ ✓'; setTimeout(function(){ copy.textContent = 'انسخ الطلب'; }, 1800); };
+    var fallback = function(){
+      var r = document.createRange(); r.selectNodeContents(pre);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      try { document.execCommand('copy'); done(); } catch (err) {}
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
 </body>
 </html>
